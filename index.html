@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Установка брекетов | Ровные зубы и красивая улыбка</title>
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Иконки Phosphor -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="smooth-scroll">
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container double-bezel">
+            <div class="nav-inner">
+                <div class="logo font-outfit">SMILE<span class="font-light">CLINIC</span></div>
+                <div class="nav-links">
+                    <a href="#problems">Показания</a>
+                    <a href="#types">Виды</a>
+                    <a href="#pricing">Цены</a>
+                    <a href="#doctor">Врач</a>
+                </div>
+                <a href="https://t.me/manath" target="_blank" class="btn btn-sm">
+                    <span>Консультация</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Главный экран -->
+    <header class="hero section-spacing">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <!-- Сюда вставляется сгенерированное фото/видео (п.1 из промптов) -->
+            <img src="assets/image1.png" alt="Улыбка" class="hero-img" id="hero-media">
+        </div>
+        
+        <div class="container hero-content text-center">
+            <div class="eyebrow-badge fade-up">Ортодонтия премиум-класса</div>
+            <h1 class="hero-title font-outfit fade-up">Ровные зубы и красивая улыбка — уже через несколько месяцев</h1>
+            <p class="hero-subtitle fade-up">Исправляем прикус и выравниваем зубы взрослым и подросткам. Современные брекет-системы, опытные ортодонты и поэтапное сопровождение.</p>
+            
+            <div class="hero-actions fade-up">
+                <a href="https://t.me/manath" target="_blank" class="btn btn-primary magnetic-btn">
+                    <span>Записаться на консультацию</span>
+                    <div class="btn-icon-wrapper"><i class="ph ph-telegram-logo"></i></div>
+                </a>
+                <a href="#pricing" class="btn btn-secondary magnetic-btn">
+                    <span>Узнать стоимость</span>
+                </a>
+            </div>
+            
+            <div class="hero-trust fade-up">
+                <div class="trust-item"><i class="ph ph-check-circle"></i> От 0% рассрочка</div>
+                <div class="trust-item"><i class="ph ph-check-circle"></i> Консультация + план лечения</div>
+                <div class="trust-item"><i class="ph ph-check-circle"></i> Брекеты под любой бюджет</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Блок «Какие проблемы решают брекеты» (Bento Grid) -->
+    <section id="problems" class="section-spacing bg-silver">
+        <div class="container">
+            <div class="section-header fade-up">
+                <div class="eyebrow-badge">Показания</div>
+                <h2 class="font-outfit">Брекеты помогают, если у вас:</h2>
+            </div>
+            
+            <div class="bento-grid fade-up">
+                <div class="bento-card double-bezel col-span-2 row-span-2">
+                    <div class="bento-inner dark-card">
+                        <i class="ph ph-align-left text-4xl mb-6"></i>
+                        <h3>Неровные зубы и скученность</h3>
+                        <p>Зубы «наезжают» друг на друга или стоят криво, мешая нормальной гигиене и эстетике.</p>
+                        <img src="assets/aligned.png" alt="Выравнивание" style="width:100%; border-radius:1rem; margin-top:1.5rem; object-fit:cover; height:200px">
+                    </div>
+                </div>
+                <div class="bento-card double-bezel col-span-1">
+                    <div class="bento-inner light-card">
+                        <h3>Щели между зубами</h3>
+                        <p>Диастемы и тремы, нарушающие красоту улыбки.</p>
+                        <img src="assets/dental_mirror.png" alt="Зеркало" style="width:100%; border-radius:1rem; margin-top:1.5rem; object-fit:cover; height:150px">
+                    </div>
+                </div>
+                <div class="bento-card double-bezel col-span-1">
+                    <div class="bento-inner light-card">
+                        <h3>Неправильный прикус</h3>
+                        <p>Глубокий, перекрестный или открытый прикус.</p>
+                    </div>
+                </div>
+                <div class="bento-card double-bezel col-span-2">
+                    <div class="bento-inner accent-card flex-row-center">
+                        <div class="card-text">
+                            <h3>Дискомфорт при жевании</h3>
+                            <p>Боли в челюстном суставе, стираемость зубов и щелканье при открывании рта.</p>
+                        </div>
+                        <i class="ph ph-tooth text-6xl opacity-20"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12 fade-up">
+                <p class="text-xl font-medium">Даже сложные случаи можно исправить без операции.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. До/После -->
+    <section id="cases" class="section-spacing">
+        <div class="container overflow-hidden">
+            <div class="section-header text-center fade-up">
+                <div class="eyebrow-badge mx-auto">Результаты</div>
+                <h2 class="font-outfit">Посмотрите, как меняется улыбка после лечения</h2>
+            </div>
+            
+            <div class="cases-carousel fade-up">
+                <div class="case-card double-bezel">
+                    <div class="case-inner bg-silver">
+                        <img src="assets/image2.png" alt="До / После" class="case-img-placeholder" style="width:100%; object-fit:cover; padding:0; border:none;">
+                        <div class="case-info">
+                            <h4 class="font-outfit">Исправление скученности зубов</h4>
+                            <div class="case-meta">
+                                <span><i class="ph ph-clock"></i> 11 месяцев</span>
+                                <span><i class="ph ph-asterisk"></i> Керамические брекеты</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="case-card double-bezel">
+                    <div class="case-inner bg-silver">
+                        <img src="assets/image2.png" alt="До / После" class="case-img-placeholder" style="width:100%; object-fit:cover; padding:0; border:none;">
+                        <div class="case-info">
+                            <h4 class="font-outfit">Коррекция глубокого прикуса</h4>
+                            <div class="case-meta">
+                                <span><i class="ph ph-clock"></i> 14 месяцев</span>
+                                <span><i class="ph ph-asterisk"></i> Металлические брекеты</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="case-card double-bezel">
+                    <div class="case-inner bg-silver">
+                        <img src="assets/image2.png" alt="До / После" class="case-img-placeholder" style="width:100%; object-fit:cover; padding:0; border:none;">
+                        <div class="case-info">
+                            <h4 class="font-outfit">Закрытие диастемы</h4>
+                            <div class="case-meta">
+                                <span><i class="ph ph-clock"></i> 8 месяцев</span>
+                                <span><i class="ph ph-asterisk"></i> Сапфировые брекеты</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-16 fade-up">
+                <a href="https://t.me/manath" target="_blank" class="btn btn-primary magnetic-btn mx-auto">
+                    <span>Получить консультацию ортодонта</span>
+                    <div class="btn-icon-wrapper"><i class="ph ph-telegram-logo"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Виды брекетов -->
+    <section id="types" class="section-spacing bg-silver">
+        <div class="container">
+            <div class="section-header fade-up">
+                <div class="eyebrow-badge">Системы</div>
+                <h2 class="font-outfit">Подберем брекеты под ваш случай и бюджет</h2>
+            </div>
+            
+            <div class="types-grid fade-up">
+                <!-- Металлические -->
+                <div class="type-card double-bezel">
+                    <div class="type-inner white-card">
+                        <div class="type-img-wrapper">
+                            <!-- Место для фото металлических брекетов (п.3 из промптов) -->
+                            <img src="assets/metal_braces.png" alt="Металлические брекеты" class="placeholder-img" style="width:100%; object-fit:cover;">
+                        </div>
+                        <div class="type-content">
+                            <h3 class="font-outfit">Металлические</h3>
+                            <ul class="type-features">
+                                <li><i class="ph ph-shield-check"></i> Самые надежные</li>
+                                <li><i class="ph ph-lightning"></i> Быстрое лечение</li>
+                                <li><i class="ph ph-wallet"></i> Доступная цена</li>
+                            </ul>
+                            <div class="type-action">
+                                <span class="price">от 45 000 ₽</span>
+                                <a href="https://t.me/manath" target="_blank" class="btn btn-sm btn-outline magnetic-btn">Узнать подробнее</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Керамические -->
+                <div class="type-card double-bezel">
+                    <div class="type-inner white-card">
+                        <div class="type-img-wrapper">
+                            <!-- Место для фото керамических брекетов (п.3 из промптов) -->
+                            <img src="assets/ceramic_braces.png" alt="Керамические брекеты" class="placeholder-img" style="width:100%; object-fit:cover;">
+                        </div>
+                        <div class="type-content">
+                            <h3 class="font-outfit">Керамические</h3>
+                            <ul class="type-features">
+                                <li><i class="ph ph-eye-slash"></i> Менее заметны</li>
+                                <li><i class="ph ph-sparkle"></i> Эстетичный внешний вид</li>
+                                <li><i class="ph ph-smiley"></i> Комфортны в ношении</li>
+                            </ul>
+                            <div class="type-action">
+                                <span class="price">от 65 000 ₽</span>
+                                <a href="https://t.me/manath" target="_blank" class="btn btn-sm btn-outline magnetic-btn">Узнать подробнее</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Сапфировые -->
+                <div class="type-card double-bezel">
+                    <div class="type-inner white-card">
+                        <div class="type-img-wrapper">
+                            <!-- Место для фото сапфировых брекетов (п.3 из промптов) -->
+                            <img src="assets/saphire_braces.png" alt="Сапфировые брекеты" class="placeholder-img" style="width:100%; object-fit:cover;">
+                        </div>
+                        <div class="type-content">
+                            <h3 class="font-outfit">Сапфировые</h3>
+                            <ul class="type-features">
+                                <li><i class="ph ph-drop"></i> Практически прозрачные</li>
+                                <li><i class="ph ph-diamond"></i> Максимальная эстетика</li>
+                                <li><i class="ph ph-star"></i> Не окрашиваются</li>
+                            </ul>
+                            <div class="type-action">
+                                <span class="price">от 85 000 ₽</span>
+                                <a href="https://t.me/manath" target="_blank" class="btn btn-sm btn-outline magnetic-btn">Узнать подробнее</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Как проходит лечение (GSAP Pinned Scroll) -->
+    <section id="process" class="section-spacing">
+        <div class="container process-container flex-split">
+            <div class="process-left">
+                <div class="sticky-wrapper">
+                    <div class="eyebrow-badge">Процесс</div>
+                    <h2 class="font-outfit">Как проходит установка брекетов</h2>
+                    <p class="text-lg mt-6 text-muted">Мы сопровождаем вас на каждом этапе: от первого снимка до снятия системы и идеальной улыбки.</p>
+                </div>
+            </div>
+            
+            <div class="process-right">
+                <div class="step-card double-bezel fade-up">
+                    <div class="step-inner bg-silver">
+                        <div class="step-num font-outfit">01</div>
+                        <h3>Консультация и диагностика</h3>
+                        <p>Снимки, осмотр и составление подробного плана лечения.</p>
+                    </div>
+                </div>
+                <div class="step-card double-bezel fade-up">
+                    <div class="step-inner bg-silver">
+                        <div class="step-num font-outfit">02</div>
+                        <h3>Подбор брекет-системы</h3>
+                        <p>Подбираем оптимальный вариант под ваш бюджет и эстетические пожелания.</p>
+                    </div>
+                </div>
+                <div class="step-card double-bezel fade-up">
+                    <div class="step-inner bg-silver">
+                        <div class="step-num font-outfit">03</div>
+                        <h3>Установка брекетов</h3>
+                        <p>Абсолютно безболезненная процедура, которая занимает около 1–2 часов.</p>
+                    </div>
+                </div>
+                <div class="step-card double-bezel fade-up">
+                    <div class="step-inner bg-silver">
+                        <div class="step-num font-outfit">04</div>
+                        <h3>Регулярные коррекции</h3>
+                        <p>Контроль лечения и замена дуг раз в несколько недель.</p>
+                    </div>
+                </div>
+                <div class="step-card double-bezel fade-up">
+                    <div class="step-inner bg-silver">
+                        <div class="step-num font-outfit">05</div>
+                        <h3>Снятие брекетов и ретейнеры</h3>
+                        <p>Снимаем систему и устанавливаем ретейнеры, чтобы закрепить результат навсегда.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Цены -->
+    <section id="pricing" class="section-spacing bg-silver">
+        <div class="container max-w-4xl">
+            <div class="section-header text-center fade-up">
+                <div class="eyebrow-badge mx-auto">Прайс-лист</div>
+                <h2 class="font-outfit">Сколько стоят брекеты</h2>
+            </div>
+            
+            <div class="pricing-table double-bezel fade-up">
+                <div class="pricing-inner white-card">
+                    <div class="price-row">
+                        <span>Консультация ортодонта</span>
+                        <div class="price-line"></div>
+                        <span class="font-medium text-right">бесплатно / от 500 ₽</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Металлические брекеты</span>
+                        <div class="price-line"></div>
+                        <span class="font-medium text-right">от 45 000 ₽</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Керамические брекеты</span>
+                        <div class="price-line"></div>
+                        <span class="font-medium text-right">от 65 000 ₽</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Сапфировые брекеты</span>
+                        <div class="price-line"></div>
+                        <span class="font-medium text-right">от 85 000 ₽</span>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="text-center mt-6 text-muted fade-up">Стоимость зависит от сложности случая и выбранной системы.</p>
+            
+            <div class="text-center mt-10 fade-up">
+                <a href="https://t.me/manath" target="_blank" class="btn btn-primary magnetic-btn mx-auto">
+                    <span>Рассчитать стоимость</span>
+                    <div class="btn-icon-wrapper"><i class="ph ph-telegram-logo"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Врач (Editorial Split) -->
+    <section id="doctor" class="section-spacing">
+        <div class="container flex-split items-center">
+            <div class="doctor-img-container double-bezel fade-up">
+                <div class="doctor-inner white-card">
+                    <!-- Место для фото врача (п.4) -->
+                    <img src="assets/orthodontist.png" alt="Врач-ортодонт" class="doctor-photo-placeholder" style="width:100%; object-fit:cover;">
+                </div>
+            </div>
+            
+            <div class="doctor-info fade-up">
+                <div class="eyebrow-badge">Специалист</div>
+                <h2 class="font-outfit mb-6">Вас будет лечить опытный ортодонт</h2>
+                <p class="text-xl mb-8">Более 8 лет помогаем пациентам исправлять прикус и уверенно улыбаться.</p>
+                
+                <ul class="doctor-stats">
+                    <li>
+                        <div class="stat-num font-outfit">8+</div>
+                        <div class="stat-label">Лет опыта</div>
+                    </li>
+                    <li>
+                        <div class="stat-num font-outfit">1500+</div>
+                        <div class="stat-label">Довольных пациентов</div>
+                    </li>
+                    <li>
+                        <div class="stat-num font-outfit">12</div>
+                        <div class="stat-label">Сертификатов</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Почему мы -->
+    <section class="section-spacing bg-silver">
+        <div class="container text-center">
+            <div class="section-header fade-up">
+                <div class="eyebrow-badge mx-auto">Преимущества</div>
+                <h2 class="font-outfit">Почему пациенты выбирают нашу клинику</h2>
+            </div>
+            
+            <div class="features-grid fade-up">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="ph ph-monitor-heart"></i></div>
+                    <h4>Современное оборудование</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="ph ph-stethoscope"></i></div>
+                    <h4>Опытные ортодонты</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="ph ph-chart-line-up"></i></div>
+                    <h4>Поэтапный контроль лечения</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="ph ph-credit-card"></i></div>
+                    <h4>Рассрочка без переплат</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="ph ph-armchair"></i></div>
+                    <h4>Комфортные условия</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="ph ph-headset"></i></div>
+                    <h4>Поддержка на всем этапе</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Отзывы -->
+    <section class="section-spacing">
+        <div class="container max-w-4xl">
+            <div class="section-header text-center fade-up">
+                <div class="eyebrow-badge mx-auto">Отзывы пациентов</div>
+                <h2 class="font-outfit">Что о нас говорят</h2>
+            </div>
+            
+            <div class="reviews-box double-bezel fade-up text-center">
+                <div class="reviews-inner white-card" style="padding: 2rem;">
+                    <img src="assets/set_revies.png" alt="Отзывы" style="width:100%; max-width:800px; border-radius:1rem; object-fit:contain; margin:0 auto;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FAQ -->
+    <section class="section-spacing">
+        <div class="container max-w-4xl">
+            <div class="section-header text-center fade-up">
+                <div class="eyebrow-badge mx-auto">FAQ</div>
+                <h2 class="font-outfit">Частые вопросы</h2>
+            </div>
+            
+            <div class="accordion fade-up">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Больно ли ставить брекеты?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Сама установка абсолютно безболезненна. В первые дни после установки или коррекции может ощущаться тянущий дискомфорт, который проходит через 3-5 дней.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Сколько длится лечение?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>В среднем от 1 до 2 лет, в зависимости от сложности случая. Точный срок ортодонт сможет назвать после диагностики.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Можно ли ставить брекеты взрослым?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Да, брекеты можно устанавливать в любом возрасте, если нет противопоказаний со стороны состояния костной ткани.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Можно ли платить частями?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Да, мы предоставляем внутреннюю беспроцентную рассрочку на весь период лечения.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Как часто нужно приходить к врачу?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Обычно визиты назначаются раз в 4-6 недель для замены дуг и контроля прогресса лечения.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Финальный CTA -->
+    <section id="cta" class="section-spacing cta-section fade-up">
+        <div class="container">
+            <div class="cta-box double-bezel text-center">
+                <div class="cta-inner dark-card">
+                    <div class="eyebrow-badge mx-auto bg-white/10 border-white/20 text-white">Акция</div>
+                    <h2 class="font-outfit text-white mt-4 mb-6">Сделайте первый шаг к ровной улыбке</h2>
+                    <p class="text-white/80 text-xl mb-10 max-w-2xl mx-auto">Запишитесь на консультацию — врач оценит ситуацию и предложит подходящий вариант лечения.</p>
+                    
+                    <div class="flex-center mt-4">
+                        <a href="https://t.me/manath" target="_blank" class="btn btn-primary magnetic-btn" style="padding: 1.25rem 3rem; font-size: 1.125rem;">
+                            <span>Написать в Telegram</span>
+                            <div class="btn-icon-wrapper"><i class="ph ph-telegram-logo"></i></div>
+                        </a>
+                    </div>
+                    
+                    <div class="cta-trust mt-8 text-white/60 text-sm flex-center gap-4">
+                        <span><i class="ph ph-telegram-logo"></i> Ответим за 10 минут</span>
+                        <span><i class="ph ph-shield-check"></i> Без обязательств</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. Футер -->
+    <footer class="footer bg-white border-t border-black/5 pt-16 pb-8">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo font-outfit text-2xl mb-4">SMILE<span class="font-light">CLINIC</span></div>
+                    <p class="text-muted text-sm max-w-xs">Современная ортодонтия и эстетическая стоматология премиум-класса.</p>
+                </div>
+                
+                <div class="footer-contacts">
+                    <h5 class="font-outfit font-medium mb-4 text-lg">Контакты</h5>
+                    <ul class="text-muted space-y-2 text-sm">
+                        <li><i class="ph ph-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="ph ph-map-pin"></i> г. Москва, ул. Примерная, 10</li>
+                        <li><i class="ph ph-clock"></i> Пн-Вс: 09:00 - 21:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h5 class="font-outfit font-medium mb-4 text-lg">Мессенджеры</h5>
+                    <div class="flex gap-4">
+                        <a href="https://t.me/manath" target="_blank" class="social-icon"><i class="ph ph-whatsapp-logo text-2xl"></i></a>
+                        <a href="https://t.me/manath" target="_blank" class="social-icon"><i class="ph ph-telegram-logo text-2xl"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom mt-16 pt-8 border-t border-black/5 flex flex-col md:flex-row justify-between items-center text-xs text-muted">
+                <p>&copy; 2026 Smile Clinic. Все права защищены.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-black transition-colors">Политика конфиденциальности</a>
+                    <a href="#" class="hover:text-black transition-colors">Лицензия ЛО-77-01-000000</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="mobile-sticky-cta" style="grid-template-columns: 1fr;">
+        <a href="https://t.me/manath" target="_blank" class="mobile-btn" style="background: #229ED9; color: white;"><i class="ph ph-telegram-logo text-lg"></i> Написать в Telegram</a>
+    </div>
+
+    <!-- GSAP и Скрипты -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

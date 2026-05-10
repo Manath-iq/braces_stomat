@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# AI Agent & Workspace Files
+.agents/
+skills-lock.json
+
+# Project Prompts & Descriptions
+IMAGE_PROMPTS.md
+site_description.md
